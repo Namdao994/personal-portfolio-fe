@@ -1,0 +1,13 @@
+{
+  "hello": "_hello",
+  "about-me": "_about-me",
+  "projects": "_projects",
+  "contact-me": "_contact-me",
+  "settings": "_settings",
+  "info": "_info",
+  "find-me-in": "find me in:",
+  "tooltip-music-off": "Music off",
+  "tooltip-music-on": "Music on",
+  "menu-navigate": "navigate",
+  "menu-more": "mores"
+}

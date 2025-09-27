@@ -1,0 +1,39 @@
+{
+  "bio": {
+    "content": {
+      "about_me": {
+        "title": "自己紹介",
+        "description": "私はNamです。クリーンでユーザーフレンドリー、かつ高性能なWebアプリケーションの構築に情熱を持つフロントエンド開発者です。ReactとNode.jsの豊富な経験があり、フルスタック開発者を目指して絶えず学習を続けています。問題解決やアイデアを機能的な製品に変えること、チームで協力して影響力のあるソリューションを提供することが好きです。"
+      },
+      "education": {
+        "title": "学歴",
+        "degree": "情報技術学士号",
+        "university": "グリニッジ大学（英国）、FPT Education Vietnam経由",
+        "time": "2021年 – 2026年（卒業見込み）",
+        "GPA": "GPA: ~3.7 / 4.0"
+      },
+      "technical_skills": {
+        "title": "技術スキル"
+      },
+      "certificates": {
+        "title": "資格・認定",
+        "degree": ["VSTEP - B2 (CEFR B2 相当)"]
+      },
+      "experiences": {
+        "title": "経験",
+        "items": [
+          {
+            "position": "モバイル開発者（フリーランス）",
+            "time": "2025年6月 - 2025年8月",
+            "company": "TH Technical Trading & Services Co., Ltd.",
+            "descriptions": [
+              "React NativeとExpoを使用して、内部業務用のクロスプラットフォームモバイルアプリケーションを開発しました。",
+              "ユーザー認証、サービスリクエストフォーム、ステータス追跡UIなどの主要機能を構築しました。",
+              "Axiosを使用したRESTful APIの統合と、カスタムコンポーネントを使用したレスポンシブUIの実装を行いました。"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

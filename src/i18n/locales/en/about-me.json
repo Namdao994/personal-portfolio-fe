@@ -1,0 +1,40 @@
+{
+  "bio": {
+    "content": {
+      "about_me": {
+        "title": "About me",
+        "description": "I'm Nam, a Frontend Developer passionate about building clean, user_friendly, and performant web applications. I have strong experience with React and Node.js, and I’m continuously learning to become a fullstack developer. I enjoy solving problems, turning ideas into functional products, and collaborating in teams to deliver impactful solutions."
+      },
+
+      "education": {
+        "title": "Education",
+        "degree": "Bachelor of Information Technology",
+        "university": "University of Greenwich (UK), via FPT Education Vietnam",
+        "time": "2021 – 2026 (Expected)",
+        "GPA": "GPA: ~3.7 / 4.0"
+      },
+      "technical_skills": {
+        "title": "Technical Skills"
+      },
+      "certificates": {
+        "title": "Certificates",
+        "degree": ["VSTEP - B2 (CEFR B2 EQUIVALENT)"]
+      },
+      "experiences": {
+        "title": "Experiences",
+        "items": [
+          {
+            "position": "Mobile Developer (Freelance)",
+            "time": "June 2025 - August 2025",
+            "company": "TH Technical Trading & Services Co., Ltd.",
+            "descriptions": [
+              "Developed a cross-platform mobile application using React Native and Expo for internal business operations.",
+              "Built key features such as user authentication, service request forms, and status tracking UI.",
+              "Integrated RESTful APIs with Axios and implemented responsive UI using custom components."
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

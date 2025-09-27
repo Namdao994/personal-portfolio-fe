@@ -1,0 +1,39 @@
+{
+  "bio": {
+    "content": {
+      "about_me": {
+        "title": "Giới thiệu",
+        "description": "Tôi là Nam, một Lập trình viên Frontend với đam mê xây dựng các ứng dụng web sạch sẽ, thân thiện với người dùng và hiệu suất cao. Tôi có kinh nghiệm vững chắc với React và Node.js, và đang không ngừng học hỏi để trở thành một developer fullstack. Tôi thích giải quyết vấn đề, biến ý tưởng thành các sản phẩm chức năng và hợp tác trong team để mang lại những giải pháp có tác động."
+      },
+      "education": {
+        "title": "Học vấn",
+        "degree": "Cử nhân Công nghệ Thông tin",
+        "university": "Đại học Greenwich (Anh), thông qua FPT Education Vietnam",
+        "time": "2021 – 2026 (Dự kiến)",
+        "GPA": "GPA: ~3.7 / 4.0"
+      },
+      "technical_skills": {
+        "title": "Kỹ năng"
+      },
+      "certificates": {
+        "title": "Chứng chỉ",
+        "degree": ["VSTEP - B2 (TƯƠNG ĐƯƠNG CEFR B2)"]
+      },
+      "experiences": {
+        "title": "Kinh nghiệm",
+        "items": [
+          {
+            "position": "Lập trình viên Mobile (Freelance)",
+            "time": "Tháng 6/2025 - Tháng 8/2025",
+            "company": "Công ty TNHH Thương Mại & Dịch Vụ Kỹ Thuật TH",
+            "descriptions": [
+              "Phát triển một ứng dụng di động đa nền tảng bằng React Native và Expo cho hoạt động kinh doanh nội bộ.",
+              "Xây dựng các tính năng chính như xác thực người dùng, biểu mẫu yêu cầu dịch vụ và giao diện theo dõi trạng thái.",
+              "Tích hợp RESTful APIs với Axios và triển khai giao diện phản hồi bằng các component tùy chỉnh."
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

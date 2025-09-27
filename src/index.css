@@ -1,0 +1,331 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --breakpoint-xs: 30rem;
+  --font-display: 'Fira Code', monospace;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-theme-backdrop: var(--theme-backdrop);
+  --color-theme-background-soft: var(--theme-background-soft);
+  --color-theme-background: var(--theme-background);
+  --color-theme-stroke: var(--theme-stroke);
+
+  --color-heading-foreground: var(--heading-foreground);
+  --color-heading-secondary-foreground: var(--heading-secondary-foreground);
+
+  --color-primary-background: var(--primary-background);
+  --color-primary-background-hover: var(--primary-background-hover);
+  --color-background-button: var(--background-button);
+
+  --color-project-name: var(--project-name);
+
+  --color-icon-foreground: var(--icon-foreground);
+  --color-icon-facebook-foreground: var(--icon-facebook-foreground);
+  --color-icon-instagram-foreground: var(--icon-instagram-foreground);
+  --color-icon-linkedin-foreground: var(--icon-linkedin-foreground);
+  --color-icon-setting-foreground: var(--icon-setting-foreground);
+  --color-icon-info-foreground: var(--icon-info-foreground);
+  --color-icon-music-foreground: var(--icon-music-foreground);
+  --color-icon-react-foreground: var(--icon-react-foreground);
+
+  --color-hover-background-figma: var(--hover-background-figma);
+  --color-hover-background-github: var(--hover-background-github);
+
+  --color-code-keyword: var(--code-keyword);
+  --color-code-variable: var(--code-variable);
+  --color-code-string: var(--code-string);
+  --color-code-operator: var(--code-operator);
+  --color-code-component: var(--code-component);
+
+  --color-logo-javascript: var(--logo-javascript);
+  --color-logo-typescript: var(--logo-typescript);
+  --color-logo-react: var(--logo-react);
+  --color-logo-tailwind: var(--logo-tailwind);
+  --color-logo-nodejs: var(--logo-nodejs);
+  --color-logo-express: var(--logo-express);
+  --color-logo-mysql: var(--logo-mysql);
+  --color-logo-mongodb: var(--logo-mongodb);
+
+  --color-error-input: var(--error-input);
+}
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(70.38% 0.04 256.99);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(63.78% 0.237 25.44);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(86.86% 0.022 252.51);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  --theme-backdrop: oklch(12.98% 0.043 265.13);
+  --theme-background-soft: oklch(20.84% 0.042 266.36 / 0.65);
+  --theme-background: oklch(20.84% 0.042 266.36);
+  --theme-stroke: oklch(27.99% 0.041 260.33);
+
+  --heading-foreground: oklch(98.42% 0.003 247.86);
+  --heading-secondary-foreground: oklch(58.91% 0.203 257.86);
+
+  --primary-background: oklch(83.37% 0.126 67.19);
+  --primary-background-hover: oklch(89.99% 0.076 70.44);
+
+  --background-button: oklch(44.54% 0.043 257.42);
+
+  --project-name: oklch(58.34% 0.23 277.07);
+
+  --icon-foreground: oklch(55.42% 0.046 257.53);
+  --icon-facebook-foreground: oklch(58.91% 0.203 257.86);
+  --icon-instagram-foreground: oklch(61.95% 0.2 14.61);
+  --icon-linkedin-foreground: oklch(54.58% 0.13 242.27);
+  --icon-setting-foreground: oklch(83.37% 0.126 67.19);
+  --icon-info-foreground: oklch(58.34% 0.23 277.07);
+  --icon-music-foreground: oklch(78.3% 0.141 181.38);
+  --icon-react-foreground: oklch(83.2% 0.117 218.69);
+
+  --hover-background-figma: oklch(60% 0.15 257.42);
+  --hover-background-github: oklch(40% 0.02 270);
+
+  --code-keyword: oklch(58.34% 0.23 277.07);
+  --code-variable: oklch(78.3% 0.141 181.38);
+  --code-string: oklch(80.64% 0.112 11.59);
+  --code-operator: oklch(98.42% 0.003 247.86);
+  --code-component: oklch(71.05% 0.128 181.6);
+
+  --logo-javascript: oklch(89.59% 0.182 101.22);
+  --logo-typescript: oklch(56.71% 0.14 253.3);
+  --logo-react: oklch(83.2% 0.117 218.69);
+  --logo-tailwind: oklch(75.35% 0.139 232.66);
+  --logo-nodejs: oklch(65.1% 0.106 142.39);
+  --logo-express: oklch(71.18% 0.013 286.07);
+  --logo-mysql: oklch(65.1% 0.106 142.39);
+  --logo-mongodb: oklch(63.6% 0.154 143.68);
+
+  --error-input: oklch(25.75% 0.092 25.84/0.3);
+}
+
+.dark {
+  --background: oklch(20.84% 0.042 266.36);
+  --foreground: oklch(70.38% 0.04 256.99);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(12.98% 0.043 265.13);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(98.42% 0.003 247.86);
+  --destructive: oklch(63.78% 0.237 25.44);
+  --border: oklch(37.17% 0.045 257.42);
+  --input: oklch(12.98% 0.043 265.13);
+  --ring: oklch(86.86% 0.022 252.51);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+
+  --theme-backdrop: oklch(12.98% 0.043 265.13);
+  --theme-background-soft: oklch(20.84% 0.042 266.36 / 0.65);
+  --theme-background: oklch(20.84% 0.042 266.36);
+  --theme-stroke: oklch(27.99% 0.041 260.33);
+
+  --heading-foreground: oklch(98.42% 0.003 247.86);
+  --heading-secondary-foreground: oklch(58.91% 0.203 257.86);
+
+  --primary-background: oklch(83.37% 0.126 67.19);
+  --primary-background-hover: oklch(89.99% 0.076 70.44);
+
+  --project-name: oklch(58.34% 0.23 277.07);
+
+  --background-button: oklch(44.54% 0.043 257.42);
+
+  --icon-foreground: oklch(55.42% 0.046 257.53);
+
+  --icon-facebook-foreground: oklch(58.91% 0.203 257.86);
+  --icon-instagram-foreground: oklch(61.95% 0.2 14.61);
+  --icon-linkedin-foreground: oklch(54.58% 0.13 242.27);
+  --icon-setting-foreground: oklch(83.37% 0.126 67.19);
+  --icon-info-foreground: oklch(58.34% 0.23 277.07);
+  --icon-music-foreground: oklch(78.3% 0.141 181.38);
+  --icon-react-foreground: oklch(83.2% 0.117 218.69);
+
+  --hover-background-figma: oklch(60% 0.15 257.42);
+  --hover-background-github: oklch(40% 0.02 270);
+
+  --code-keyword: oklch(58.34% 0.23 277.07);
+  --code-variable: oklch(78.3% 0.141 181.38);
+  --code-string: oklch(80.64% 0.112 11.59);
+  --code-operator: oklch(98.42% 0.003 247.86);
+  --code-component: oklch(71.05% 0.128 181.6);
+
+  --logo-javascript: oklch(89.59% 0.182 101.22);
+  --logo-typescript: oklch(56.71% 0.14 253.3);
+  --logo-react: oklch(83.2% 0.117 218.69);
+  --logo-tailwind: oklch(75.35% 0.139 232.66);
+  --logo-nodejs: oklch(65.1% 0.106 142.39);
+  --logo-express: oklch(71.18% 0.013 286.07);
+  --logo-mysql: oklch(65.1% 0.106 142.39);
+  --logo-mongodb: oklch(63.6% 0.154 143.68);
+
+  --error-input: oklch(25.75% 0.092 25.84/ 0.3);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-display;
+  }
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 30px var(--input) inset !important;
+  }
+  input:-webkit-autofill {
+    -webkit-text-fill-color: var(--heading-foreground) !important;
+  }
+  .syntax-highlighter-line-content {
+    @apply flex-1 -indent-10 pl-10;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 25%;
+  }
+  50% {
+    background-position: 25% 50%;
+  }
+  75% {
+    background-position: 50% 75%;
+  }
+  100% {
+    background-position: 75% 100%;
+  }
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0.3;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  100% {
+    opacity: 0.3;
+    transform: scale(0.95);
+  }
+}
+
+@layer utilities {
+  .animate-gradient {
+    animation: gradient 8s linear infinite;
+  }
+  .animate-fade-loop {
+    animation: fade 4s ease-in-out infinite;
+  }
+  .border-left-bg-primary {
+    @apply relative before:content-[''] before:block before:absolute before:top-0 before:left-0 before:bottom-0 before:w-1 before:rounded-sm before:bg-primary-background;
+  }
+
+  .scrollbar-textarea::-webkit-scrollbar {
+    @apply h-2 w-2;
+  }
+
+  .scrollbar-textarea::-webkit-scrollbar-track {
+    @apply bg-transparent mt-1 ml-1;
+  }
+
+  .scrollbar-textarea::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full;
+  }
+
+  .scrollbar-textarea::-webkit-scrollbar-thumb:hover {
+    @apply bg-border/80;
+  }
+
+  .btn-interactive {
+    @apply transition-all duration-300
+            hover:-translate-y-1
+           active:bg-primary-background-hover 
+           select-none;
+  }
+}
